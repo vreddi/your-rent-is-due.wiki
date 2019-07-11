@@ -1,1 +1,0 @@
-[Source code](https://github.com/vreddi/your-rent-is-due/blob/develop/src/schema/types/trackingItemType.js)
