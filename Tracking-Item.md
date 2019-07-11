@@ -10,5 +10,5 @@
 | reccuringDate          | DateTime          | Date indicating the recurring payment due date.                                    |
 | userId                 | GUID              | Unique identifier of the user associated with this tracking item.                  |
 | subscriptionTemplateId | GUID              | Unique identifier of the subscription template associated with this tracking item. |
-| frequency              | FrequencyEnumType | Value indicating the frequency of the payment due date.                            |
+| frequency              | [FrequencyEnumType](https://github.com/vreddi/your-rent-is-due/wiki/FrequencyEnumType) | Value indicating the frequency of the payment due date.                            |
 | type                   | TypeEnumType      | Value indicating the type of the tracking item.                                    |
