@@ -1,3 +1,4 @@
+Represents the user that is logged in the application.
 
 ## Schema
 | Property   | Type    | Description                                                              |
