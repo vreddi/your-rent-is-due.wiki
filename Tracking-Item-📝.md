@@ -1,3 +1,5 @@
+Represents the item that needs to be tracked by the user. This could be a subscription or any bill that occurs at a fixed frequency.
+
 # Schema
 | Property               | Type              | Description                                                                        |
 |------------------------|-------------------|------------------------------------------------------------------------------------|
